@@ -62,7 +62,7 @@ export default function Landing() {
             />{" "}
           </SwiperSlide>
         </Swiper>
-        <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-3 z-50">
+        <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-3 z-1">
           {/* Prev bullet */}
           <button
             onClick={() => swiperRef?.current?.slidePrev()}
